@@ -55,7 +55,6 @@ Thumbs.db
 *.pt
 *.pth
 *.onnx
-!yolov8n.pt
 
 # Output files
 output.mp4
